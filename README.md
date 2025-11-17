@@ -40,3 +40,8 @@
 4. 在每个十六进制字符之间插入点，并追加后缀 `.ip6.arpa`：
    - 结果：`3.d.5.2.6.3.0.0.0.9.3.0.5.1.0.2.ip6.arpa`
 
+## 下载
+   - 避免运行bat出错，请在releases中下载：
+   - https://github.com/YGGYDW/IPV6-IP6.Arpa/releases/tag/IPV6-IP6.ARPA
+
+
